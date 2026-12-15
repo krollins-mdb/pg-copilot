@@ -7,7 +7,7 @@ Remember that LLMs can be useful tools, but they have limits and you should neve
 ## What's included
 
 - **Copilot instructions file** ([`.github/copilot-instructions.md`](.github/copilot-instructions.md)): Configures Copilot to understand MongoDB's P&G process
-- **Company process files**: Reference documents for [Leadership Principles](company-process-files/leadership-principles.md), [MongoDB Values](company-process-files/mongodb-values.md), [Title Matrix](company-process-files/title-matrix.md), and [ERG P&G Guide](company-process-files/erg-pg-self-reflection-guide.md)
+- **Company process files**: Reference documents for [Leadership Principles](company-process-files/leadership-principles.md), [MongoDB Values](company-process-files/mongodb-values.md), [Technical Writer Title Matrix](company-process-files/title-matrix.md), [Software Engineer Title Matrix](company-process-files/software-engineer-title-matrix.md), R&D Performance Guidelines ([SE2](company-process-files/se2-performance-guidelines.md), [SE3](company-process-files/se3-performance-guidelines.md), [Senior](company-process-files/senior-engineer-performance-guidelines.md), [Staff](company-process-files/staff-engineer-performance-guidelines.md)), and [ERG P&G Guide](company-process-files/erg-pg-self-reflection-guide.md)
 - **Reflection template** ([`[cycle]-reflection.md`]([cycle]-reflection.md)): Your working document for this cycle's self reflection
 
 ## Getting started
